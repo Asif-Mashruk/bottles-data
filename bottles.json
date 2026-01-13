@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "1L",
+    "material": "Plastic",
+    "weight": "35g",
+    "lifespan": "1 day",
+    "price": 30,
+    "reusable": false,
+    "hotWater": false,
+    "coldWater": true,
+    "image": "https://example.com/images/aquafina-1l.png"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "weight": "25g",
+    "lifespan": "1 day",
+    "price": 20,
+    "reusable": false,
+    "hotWater": false,
+    "coldWater": true,
+    "image": "https://example.com/images/kinley-500ml.png"
+  },
+  {
+    "id": 3,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "weight": "420g",
+    "lifespan": "10+ years",
+    "price": 2500,
+    "reusable": true,
+    "hotWater": true,
+    "coldWater": true,
+    "image": "https://example.com/images/hydroflask-750ml.png"
+  },
+  {
+    "id": 4,
+    "brand": "Nalgene",
+    "capacity": "1L",
+    "material": "BPA-Free Plastic",
+    "weight": "180g",
+    "lifespan": "5–7 years",
+    "price": 1200,
+    "reusable": true,
+    "hotWater": false,
+    "coldWater": true,
+    "image": "https://example.com/images/nalgene-1l.png"
+  },
+  {
+    "id": 5,
+    "brand": "Tupperware",
+    "capacity": "600ml",
+    "material": "Plastic",
+    "weight": "150g",
+    "lifespan": "3–5 years",
+    "price": 800,
+    "reusable": true,
+    "hotWater": true,
+    "coldWater": true,
+    "image": "https://example.com/images/tupperware-600ml.png"
+  }
+]
